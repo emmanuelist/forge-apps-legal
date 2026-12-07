@@ -6,7 +6,7 @@ title: Terms of service
 
 Last updated: 6 December 2026
 
-These terms cover the Atlassian Forge apps published by Emmanuel Paul ("we"), including the Close Room test build (`closeroom-spike`).
+These terms cover the Atlassian Forge apps published by Emmanuel Paul ("we"), including Cloture and the Close Room test build (`closeroom-spike`).
 
 1. **Free to use.** The app is provided free of charge.
 2. **As is.** The app is provided "as is", without warranties of any kind. It is a tool to help organize work. It does not provide accounting, audit or legal advice, and it does not replace your organization's own controls and review.

@@ -4,26 +4,48 @@ title: Privacy policy
 
 # Privacy policy
 
-Last updated: 6 December 2026
+Last updated: 7 December 2026
 
-This policy covers the Atlassian Forge apps published by Emmanuel Paul ("we"), including the Close Room test build (`closeroom-spike`).
+This policy covers the Atlassian Forge apps published by Emmanuel Paul ("we"): **Cloture**, and the
+earlier Close Room test build (`closeroom-spike`).
 
-## What the app does with your data
+## What the apps do with your data
 
-- The app runs entirely on Atlassian's Forge platform, inside your Atlassian site. It is eligible for Atlassian's "Runs on Atlassian" program.
-- It reads Jira work items (such as summary, status, assignee, due date and issue links) and changes their status only when a signed-in user asks it to. Every request runs with that user's own Jira permissions.
-- Its Rovo agent sends the user's question and the app's results to Atlassian Rovo, which processes them under Atlassian's terms.
+- They run entirely on Atlassian's Forge platform, inside your Atlassian site, and are eligible for
+  Atlassian's "Runs on Atlassian" program. No data is sent to any server outside Atlassian.
+- They read Jira work items in the project you choose (such as summary, status, assignee, due date,
+  labels and issue links) and the display names of the people on them.
+- When a signed-in user asks, they create sample work items and links, mark a task prepared, sign a
+  task off and move it to Done. These requests run with that user's own Jira permissions.
+- **Cloture also acts on its own** in one case: when a task in the close project reaches Done
+  without a sign-off recorded in Cloture, it moves the task back and adds a comment explaining why.
+- The Rovo agent sends the user's question and the app's results to Atlassian Rovo, which processes
+  them under Atlassian's terms.
+
+## What Cloture stores
+
+Cloture keeps a small sign-off ledger in Forge storage, which Atlassian hosts with your site's app
+data:
+
+- the project chosen as the close project, and the month being closed;
+- for each close task, who marked it prepared and who signed it off, as Atlassian account IDs, with
+  the time of each;
+- how many times a sign-off of that task was refused.
+
+It stores no names, email addresses or work item contents. Account IDs are personal data, so
+Cloture declares that it stores personal data.
 
 ## What we do not do
 
-- We do not send your data to any server outside Atlassian.
-- We do not store personal data outside your Atlassian site.
+- We do not send your data outside Atlassian.
 - We do not use analytics, tracking or advertising.
 - We do not sell or share your data.
 
 ## Data retention
 
-The app keeps no copy of your data. Anything it reads stays in your Jira site, under your organization's own retention settings. Uninstalling the app removes it from your site.
+The ledger stays in Forge storage while Cloture is installed. Uninstalling the app removes its
+stored data under Atlassian's Forge data retention rules. Everything else stays in your Jira site,
+under your organization's own retention settings.
 
 ## Contact
 
